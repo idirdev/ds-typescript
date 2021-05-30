@@ -50,3 +50,31 @@ console.log(trie.autocomplete("hel")); // ["hello", "help"]
 
 - TypeScript 5
 - No external dependencies
+
+---
+
+## 🇫🇷 Français
+
+Collection complète de structures de données implémentées en TypeScript avec sécurité de types complète et génériques.
+
+### Structures implémentées
+
+| Structure           | Opérations                                                        |
+|---------------------|-------------------------------------------------------------------|
+| LinkedList          | append, prepend, delete, find, reverse, toArray                  |
+| DoublyLinkedList    | append, prepend, insertAt, delete, deleteAt, find                |
+| Stack               | push, pop, peek, isEmpty, size                                   |
+| Queue               | enqueue, dequeue, front, isEmpty, size                           |
+| BinarySearchTree    | insert, search, delete, inOrder, preOrder, postOrder, min, max   |
+| HashTable           | set, get, delete, has, keys, values, resize                      |
+| Heap (Min/Max)      | insert, extract, peek, heapify, heapSort                         |
+| Graph               | addVertex, addEdge, bfs, dfs, shortestPath (Dijkstra)            |
+| Trie                | insert, search, startsWith, delete, autocomplete                 |
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run build
+npm start
+```
