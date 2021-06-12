@@ -1,3 +1,9 @@
+import { LinkedList } from "./LinkedList";
+import { BinarySearchTree } from "./BinarySearchTree";
+import { Graph } from "./Graph";
+import { Trie } from "./Trie";
+import { Heap } from "./Heap";
+
 export { LinkedList } from "./LinkedList";
 export { DoublyLinkedList } from "./DoublyLinkedList";
 export { Stack } from "./Stack";
@@ -10,12 +16,6 @@ export { Trie } from "./Trie";
 
 // Quick demo when run directly
 if (require.main === module) {
-  const { LinkedList } = require("./LinkedList");
-  const { BinarySearchTree } = require("./BinarySearchTree");
-  const { Graph } = require("./Graph");
-  const { Trie } = require("./Trie");
-  const { Heap } = require("./Heap");
-
   console.log("=== DS TypeScript Demo ===\n");
 
   // Linked List
