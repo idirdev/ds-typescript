@@ -36,7 +36,7 @@ if (require.main === module) {
   // Heap
   const heap = Heap.heapify([5, 3, 8, 1, 9, 2, 7], "min");
   const sorted: number[] = [];
-  while (!heap.isEmpty()) sorted.push(heap.extract());
+  while (!heap.isEmpty()) sorted.push(heap.extract()!);
   console.log("\nHeap Sort:     ", sorted.join(", "));
 
   // Graph
