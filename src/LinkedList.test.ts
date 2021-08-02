@@ -4,7 +4,7 @@ import { LinkedList } from "./LinkedList";
 describe("LinkedList", () => {
   it("starts empty", () => {
     const list = new LinkedList<number>();
-    expect(list.size()).toBe(0);
+    expect(list.size).toBe(0);
     expect(list.toArray()).toEqual([]);
   });
 
@@ -12,7 +12,7 @@ describe("LinkedList", () => {
     const list = new LinkedList<number>();
     list.append(1).append(2).append(3);
     expect(list.toArray()).toEqual([1, 2, 3]);
-    expect(list.size()).toBe(3);
+    expect(list.size).toBe(3);
   });
 
   it("prepend adds to front", () => {
@@ -26,7 +26,7 @@ describe("LinkedList", () => {
     list.append(1).append(2).append(3);
     expect(list.delete(2)).toBe(true);
     expect(list.toArray()).toEqual([1, 3]);
-    expect(list.size()).toBe(2);
+    expect(list.size).toBe(2);
   });
 
   it("delete returns false for missing value", () => {
